@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AndréSports | Loja de Produtos Esportivos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="brand">
+        <img src="imagens/logo-andresports.png" alt="Logo AndréSports" class="logo">
+        <div>
+          <h1>AndréSports</h1>
+          <p>Equipamentos e dicas para seu desempenho</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#produtos">Produtos</a>
+        <a href="#dicas">Dicas</a>
+        <a href="#contato">Contato</a>
+        <a href="#carrinho">Carrinho</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page-shell">
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Loja esportiva com AndréSports</p>
+          <h2>Equipamentos que acompanham sua rotina e seu ritmo.</h2>
+          <p>Seleção de produtos para corrida, treino funcional, ciclismo e esporte ao ar livre com qualidade e estilo.</p>
+          <a href="#produtos" class="btn btn-primary">Conheça os produtos</a>
+        </div>
+        <div class="hero-media">
+          <div class="hero-gif-grid">
+            <img src="imagens/hero-gif-1.gif" alt="Animação esportiva 1" loading="lazy">
+            <img src="imagens/hero-gif-4.gif" alt="Animação esportiva gimnástica" loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <section class="cards" id="produtos">
+        <header class="section-header">
+          
+          <h3>Escolhas certeiras para seu treino</h3>
+        </header>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="imagens/tenis-1.png" alt="Tênis de corrida" loading="lazy">
+            <div class="product-copy">
+              <h4>Tênis de Corrida</h4>
+              <p>Amortecimento, leveza e tração para longas distâncias.</p>
+              <a href="produto-tenis.html" class="btn btn-secondary">Quero este</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="imagens/bike-1.png" alt="Acessórios para Bike" loading="lazy">
+            <div class="product-copy">
+              <h4>Acessórios para Bike</h4>
+              <p>Capacete, luvas e suporte de garrafa para pedaladas seguras.</p>
+              <a href="produto-bike.html" class="btn btn-secondary">Quero este</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="imagens/yoga-1.png" alt="Tapete de yoga" loading="lazy">
+            <div class="product-copy">
+              <h4>Tapete Fitness</h4>
+              <p>Conforto antiderrapante para sua prática de yoga e alongamento.</p>
+              <a href="produto-yoga.html" class="btn btn-secondary">Quero este</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tips" id="dicas">
+        <header class="section-header">
+          
+          <h3>Conselhos práticos para treinar seguro</h3>
+        </header>
+
+        <div class="tip-grid">
+          <article class="tip-card">
+            <h4>Escolha o calçado certo</h4>
+            <p>Um bom tênis evita lesões e melhora seu desempenho em cada pisada.</p>
+          </article>
+          <article class="tip-card">
+            <h4>Hidrate-se antes e depois</h4>
+            <p>Beber água regularmente é tão importante quanto escolher o material certo.</p>
+          </article>
+          <article class="tip-card">
+            <h4>Intercale exercícios</h4>
+            <p>Combine treino aeróbico e força para um resultado mais equilibrado.</p>
+          </article>
+        </div>
+
+        <div class="interaction-panel">
+          <h4>Quer uma recomendação personalizada?</h4>
+          <p>Selecione seu objetivo e veja o produto ideal.</p>
+          <select id="goalSelect">
+            <option value="corrida">Correr mais rápido</option>
+            <option value="forca">Aumentar força muscular</option>
+            <option value="recuperacao">Recuperar após treino</option>
+          </select>
+          <button id="recommendBtn" class="btn btn-primary">Ver recomendação</button>
+          <p id="recommendation" class="recommendation"></p>
+          <div id="recommendationCard" class="recommendation-card"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="carrinho"></div>
+
+    <footer class="site-footer" id="contato">
+      <div>
+        <h4>Fale com o André</h4>
+        <p>Qualquer reclamação, dúvida ou sugestão, fale com ele!
+          <br>
+          E-mail: <a href="mailto:andregondim@ulife.com.br">andregondim@ulife.com.br</a>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Início</a>
+        <a href="#produtos">Produtos</a>
+        
+        <a href="#dicas">Dicas</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

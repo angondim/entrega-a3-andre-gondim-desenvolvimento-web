@@ -1,0 +1,14 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d6b8f" />
+      <stop offset="100%" stop-color="#0a243c" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" rx="40" />
+  <circle cx="220" cy="320" r="140" fill="#ffffff22" />
+  <circle cx="480" cy="220" r="110" fill="#ffffff14" />
+  <rect x="260" y="300" width="280" height="120" rx="20" fill="#ffffff" opacity="0.14" />
+  <text x="400" y="330" font-family="Segoe UI, sans-serif" font-size="42" fill="#ffffff" text-anchor="middle">Tênis</text>
+  <text x="400" y="385" font-family="Segoe UI, sans-serif" font-size="24" fill="#c8d4f0" text-anchor="middle">Visual de produto</text>
+</svg>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tênis de Corrida | AndréSports</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="brand">
+        <img src="imagens/logo-andresports.png" alt="Logo AndréSports" class="logo">
+        <div>
+          <h1>AndréSports</h1>
+          <p>Equipamentos e dicas para seu desempenho</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Voltar</a>
+        <a href="index.html#produtos">Produtos</a>
+        
+        <a href="#carrinho">Carrinho</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page-shell">
+
+    <main>
+      <section class="produto-detail">
+        <div class="produto-hero">
+          <div class="produto-gallery">
+            <img id="galleryImage" src="imagens/tenis-1.png" alt="Tênis de corrida profissional" loading="lazy">
+            <div class="gallery-tabs">
+              <button type="button" class="gallery-tab active" data-image="imagens/tenis-1.png">
+                <img src="imagens/tenis-1.png" alt="Vista do tênis 1">
+              </button>
+              <button type="button" class="gallery-tab" data-image="imagens/tenis-2.png">
+                <img src="imagens/tenis-2.png" alt="Vista do tênis 2">
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="produto-info">
+          <h2>Tênis de Corrida Premium</h2>
+          <p class="preco">R$ 349,90</p>
+          
+          <h3>Características principais:</h3>
+          <ul>
+            <li><strong>Amortecimento avançado:</strong> Tecnologia gel que absorve impacto</li>
+            <li><strong>Leveza:</strong> Apenas 280g por sapato</li>
+            <li><strong>Tração:</strong> Solado com padrão especial para correr em qualquer superfície</li>
+            <li><strong>Respirabilidade:</strong> Mesh superior que mantém os pés frescos</li>
+            <li><strong>Durabilidade:</strong> Resistente até 800km de uso</li>
+          </ul>
+
+          <h3>Tamanhos disponíveis:</h3>
+          <div class="tamanhos">
+            <button class="tamanho">34</button>
+            <button class="tamanho">35</button>
+            <button class="tamanho">36</button>
+            <button class="tamanho">37</button>
+            <button class="tamanho">38</button>
+            <button class="tamanho">39</button>
+            <button class="tamanho">40</button>
+          </div>
+
+          <button class="btn btn-primary" id="comprarBtn">Adicionar ao Carrinho</button>
+        </div>
+      </section>
+
+      <section class="produto-video">
+        <h3>Veja o produto em ação:</h3>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/lfl1aQCj1nk" title="Vídeo de tênis de corrida AndréSports" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </section>
+
+      <section class="recomendacoes">
+        <h3>Produtos relacionados:</h3>
+        <div class="related-products">
+          <a href="produto-bike.html" class="btn btn-secondary">Ver Acessórios para Bike</a>
+          <a href="produto-yoga.html" class="btn btn-secondary">Ver Tapete Fitness</a>
+        </div>
+      </section>
+    </main>
+
+    <div id="carrinho"></div>
+
+    <footer>
+      <p>&copy; 2026 AndréSports. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script>
+    const comprarBtn = document.getElementById('comprarBtn');
+    const galleryImage = document.getElementById('galleryImage');
+    const galleryTabs = document.querySelectorAll('.gallery-tab');
+
+    comprarBtn.addEventListener('click', () => {
+      alert('Tênis de Corrida adicionado ao carrinho!\nNosso time entrará em contato para confirmar sua compra.');
+    });
+
+    galleryTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        galleryTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        galleryImage.src = tab.dataset.image;
+      });
+    });
+  </script>
+</body>
+</html>

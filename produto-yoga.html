@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tapete Fitness | AndréSports</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="brand">
+        <img src="imagens/logo-andresports.png" alt="Logo AndréSports" class="logo">
+        <div>
+          <h1>AndréSports</h1>
+          <p>Equipamentos e dicas para seu desempenho</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Voltar</a>
+        <a href="index.html#produtos">Produtos</a>
+        
+        <a href="#carrinho">Carrinho</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page-shell">
+
+    <main>
+      <section class="produto-detail">
+        <div class="produto-hero">
+          <div class="produto-gallery">
+            <img id="galleryImage" src="imagens/yoga-1.png" alt="Tapete de yoga premium" loading="lazy">
+            <div class="gallery-tabs">
+              <button type="button" class="gallery-tab active" data-image="imagens/yoga-1.png">
+                <img src="imagens/yoga-1.png" alt="Vista do tapete 1">
+              </button>
+              <button type="button" class="gallery-tab" data-image="imagens/yoga-2.png">
+                <img src="imagens/yoga-2.png" alt="Vista do tapete 2">
+              </button>
+              <button type="button" class="gallery-tab" data-image="imagens/yoga-3.png">
+                <img src="imagens/yoga-3.png" alt="Vista do tapete 3">
+              </button>
+              <button type="button" class="gallery-tab" data-image="imagens/yoga-4.png">
+                <img src="imagens/yoga-4.png" alt="Vista do tapete 4">
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="produto-info">
+          <h2>Tapete Fitness Premium</h2>
+          <p class="preco">R$ 149,90</p>
+          
+          <h3>Características principais:</h3>
+          <ul>
+            <li><strong>Material antiderrapante:</strong> Borracha natural não tóxica</li>
+            <li><strong>Dimensões:</strong> 170cm x 60cm x 6mm</li>
+            <li><strong>Conforto:</strong> Acolchoamento macio que protege articulações</li>
+            <li><strong>Durabilidade:</strong> Resistente a suor e lavável</li>
+            <li><strong>Portabilidade:</strong> Vem com alça de transporte inclusa</li>
+          </ul>
+
+          <h3>Cores disponíveis:</h3>
+          <div class="cores">
+            <button class="cor active" style="background: #8B4513;" title="Marrom">Marrom</button>
+            <button class="cor" style="background: #4B0082;" title="Roxo">Roxo</button>
+            <button class="cor" style="background: #FF1493;" title="Rosa">Rosa</button>
+            <button class="cor" style="background: #00CED1;" title="Turquesa">Turquesa</button>
+          </div>
+
+          <button class="btn btn-primary" id="comprarBtn">Adicionar ao Carrinho</button>
+        </div>
+      </section>
+
+      <section class="produto-video">
+        <h3>Conheça os benefícios:</h3>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/3QrqcbzxDaw" title="Vídeo de tapete fitness AndréSports" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </section>
+
+      <section class="recomendacoes">
+        <h3>Produtos relacionados:</h3>
+        <div class="related-products">
+          <a href="produto-tenis.html" class="btn btn-secondary">Ver Tênis de Corrida</a>
+          <a href="produto-bike.html" class="btn btn-secondary">Ver Acessórios para Bike</a>
+        </div>
+      </section>
+    </main>
+
+    <div id="carrinho"></div>
+
+    <footer>
+      <p>&copy; 2026 AndréSports. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script>
+    const comprarBtn = document.getElementById('comprarBtn');
+    const galleryImage = document.getElementById('galleryImage');
+    const galleryTabs = document.querySelectorAll('.gallery-tab');
+    const yogaColorButtons = document.querySelectorAll('.produto-info .cores .cor');
+
+    comprarBtn.addEventListener('click', () => {
+      alert('Tapete Fitness adicionado ao carrinho!\nNosso time entrará em contato para confirmar sua compra.');
+    });
+
+    galleryTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        galleryTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        galleryImage.src = tab.dataset.image;
+      });
+    });
+
+    yogaColorButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        yogaColorButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1d2b" />
+      <stop offset="100%" stop-color="#1e4a68" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#grad)" rx="40" />
+  <path d="M200 420 Q250 280 360 310 T520 380 L600 300" fill="none" stroke="#ffffff66" stroke-width="18" stroke-linecap="round" />
+  <path d="M270 260 Q330 200 420 230" fill="none" stroke="#ffffff66" stroke-width="18" stroke-linecap="round" />
+  <text x="400" y="340" font-family="Segoe UI, sans-serif" font-size="48" fill="#ffffff" text-anchor="middle">Tênis</text>
+  <text x="400" y="400" font-family="Segoe UI, sans-serif" font-size="22" fill="#c8d4f0" text-anchor="middle">Segunda imagem</text>
+</svg>

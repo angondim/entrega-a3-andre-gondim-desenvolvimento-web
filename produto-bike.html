@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acessórios para Bike | AndréSports</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="brand">
+        <img src="imagens/logo-andresports.png" alt="Logo AndréSports" class="logo">
+        <div>
+          <h1>AndréSports</h1>
+          <p>Equipamentos e dicas para seu desempenho</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Voltar</a>
+        <a href="index.html#produtos">Produtos</a>
+        
+        <a href="#carrinho">Carrinho</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page-shell">
+
+    <main>
+      <section class="produto-detail">
+        <div class="produto-hero">
+          <div class="produto-gallery">
+            <img id="galleryImage" src="imagens/bike-1.png" alt="Acessórios para bicicleta" loading="lazy">
+            <div class="gallery-tabs">
+              <button type="button" class="gallery-tab active" data-image="imagens/bike-1.png">
+                <img src="imagens/bike-1.png" alt="Vista do acessório 1">
+              </button>
+              <button type="button" class="gallery-tab" data-image="imagens/bike-2.png">
+                <img src="imagens/bike-2.png" alt="Vista do acessório 2">
+              </button>
+              <button type="button" class="gallery-tab" data-image="imagens/bike-3.png">
+                <img src="imagens/bike-3.png" alt="Vista do acessório 3">
+              </button>
+              <button type="button" class="gallery-tab" data-image="imagens/bike-4.png">
+                <img src="imagens/bike-4.png" alt="Vista do acessório 4">
+              </button>
+              <button type="button" class="gallery-tab" data-image="imagens/bike-5.png">
+                <img src="imagens/bike-5.png" alt="Vista do acessório 5">
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="produto-info">
+          <h2>Kit Completo Acessórios para Bike</h2>
+          <p class="preco">R$ 199,90</p>
+          
+          <h3>O que está incluído:</h3>
+          <ul>
+            <li><strong>Capacete aerodinâmico:</strong> Proteção máxima com ventilação</li>
+            <li><strong>Luvas ciclismo:</strong> Gel antiderrapante e absorção de impacto</li>
+            <li><strong>Suporte de garrafa:</strong> Alumínio resistente e leve</li>
+            <li><strong>Lanterna LED:</strong> Frontal e traseira para segurança noturna</li>
+            <li><strong>Bolsa de ferramenta:</strong> Câmara de ar, alavanca e kit de reparo</li>
+          </ul>
+
+          <h3>Cores disponíveis:</h3>
+          <div class="cores">
+            <button class="cor active" style="background: #000;" title="Preto">Preto</button>
+            <button class="cor" style="background: #FF4500;" title="Laranja">Laranja</button>
+            <button class="cor" style="background: #4169E1;" title="Azul">Azul</button>
+            <button class="cor" style="background: #32CD32;" title="Verde">Verde</button>
+          </div>
+
+          <button class="btn btn-primary" id="comprarBtn">Adicionar ao Carrinho</button>
+        </div>
+      </section>
+
+      <section class="produto-video">
+        <h3>Veja o produto em ação:</h3>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/IOisC4VmsHg" title="Vídeo de acessórios para bike AndréSports" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </section>
+
+      <section class="recomendacoes">
+        <h3>Produtos relacionados:</h3>
+        <div class="related-products">
+          <a href="produto-tenis.html" class="btn btn-secondary">Ver Tênis de Corrida</a>
+          <a href="produto-yoga.html" class="btn btn-secondary">Ver Tapete Fitness</a>
+        </div>
+      </section>
+    </main>
+
+    <div id="carrinho"></div>
+
+    <footer>
+      <p>&copy; 2026 AndréSports. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script>
+    const comprarBtn = document.getElementById('comprarBtn');
+    const galleryImage = document.getElementById('galleryImage');
+    const galleryTabs = document.querySelectorAll('.gallery-tab');
+    const bikeColorButtons = document.querySelectorAll('.produto-info .cores .cor');
+
+    comprarBtn.addEventListener('click', () => {
+      alert('Acessórios para Bike adicionado ao carrinho!\nNosso time entrará em contato para confirmar sua compra.');
+    });
+
+    galleryTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        galleryTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        galleryImage.src = tab.dataset.image;
+      });
+    });
+
+    bikeColorButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        bikeColorButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
